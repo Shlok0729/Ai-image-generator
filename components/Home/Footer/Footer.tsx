@@ -1,5 +1,5 @@
 import React from 'react';
-import { Github, Linkedin, Mail, MapPin, Twitter, LucideIcon } from 'lucide-react';
+import { Github, Linkedin, Mail, MapPin, LucideIcon } from 'lucide-react';
 
 // Type definitions
 interface SocialLinkProps {
