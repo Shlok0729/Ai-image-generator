@@ -189,7 +189,7 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-**Karan Chavan**
+**Shlok Desai**
 
 * GitHub: https://github.com/Shlok0729
 * LinkedIn: https://github.com/Shlok0729
